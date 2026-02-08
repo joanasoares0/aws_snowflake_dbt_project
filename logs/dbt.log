@@ -1,0 +1,32 @@
+==================== 2026-01-25 15:35:46.007333 | 019bf5cc-004a-7ee1-93e1-8bdef7c6ebc4 ====================
+Installing dbt project and profile setup
+15:35:46.026128 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+15:35:46.026950 [info ]: Success Project created successfully!
+15:35:46.026968 [info ]: Info Project name: jaffle_shop
+15:35:46.026978 [info ]: Info Project directory: jaffle_shop
+15:35:46.027113 [info ]: Info Setting up your profile...
+15:35:46.039783 [info ]: Info Creating new profile...
+15:36:46.829615 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+15:42:52.548330 [info ]: Success Profile written to /Users/joanasoares/.dbt/profiles.yml
+15:42:52.559242 [info ]: Validating profile inputs, adapters, and connection
+
+dbt-fusion 2.0.0-preview.72
+   Loading ~/.dbt/profiles.yml
+ Debugging profile: dev
+ Debugging dbt version: 2.0.0-preview.72
+ Debugging platform: macos aarch64 (unix)
+ Debugging adapter type: snowflake (remote)
+ Debugging dependencies:
+  git: OK
+ Debugging connection:
+  "account": "KKYEEIW-MX29971",
+  "user": "JOANASOARES2026",
+  "database": "AIRBNB",
+  "warehouse": "COMPUTE_WH",
+  "schema": "dbt_schema",
+  "role": "ACCOUNTADMIN"
+15:42:56.404405 [error]: dbt1011: [Snowflake] 390100 (08004): Incorrect username or password was specified.
+New version available 2.0.0-preview.101 (run `dbt system update`)
+15:42:57.069892 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [7m 11s]

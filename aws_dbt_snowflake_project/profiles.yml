@@ -4,10 +4,10 @@ aws_dbt_snowflake_project:
     dev:
       type: snowflake
       threads: 1
-      account: KKYEEIW-MX29971
-      user: JOANASOARES2026
+      account: "add_account"
+      user: "add_user"
       database: AIRBNB
       warehouse: COMPUTE_WH
       schema: dbt_schema
-      password: mowquh-vafhi2-qUjsur
+      password: "add_password"
       role: ACCOUNTADMIN

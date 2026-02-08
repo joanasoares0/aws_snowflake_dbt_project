@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: staging
+    database: AIRBNB
+    schema: STAGING
+    description: "Raw data loaded from external systems - S3 bucket."
+
+    tables:
+      - name: listings
+        description: "Customer master data."
+
+
+      - name: bookings
+        description: "Order-level transactional data."
+     
+  
+
+      - name: hosts
+        description: "Host-level data."
+   
